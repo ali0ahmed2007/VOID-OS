@@ -1,7 +1,5 @@
 # VOID//OS — Dark Fantasy HUD
 
-![VOID//OS Preview](preview.png)
-
 A customizable dark fantasy wallpaper with immersive visual effects and real-time system monitoring.
 
 **Developed by Game Hive Studios**
@@ -10,6 +8,8 @@ A customizable dark fantasy wallpaper with immersive visual effects and real-tim
 ![Linux](https://img.shields.io/badge/Linux-Tested-green)
 ![Windows](https://img.shields.io/badge/Windows-Experimental-orange)
 ![Price](https://img.shields.io/badge/Price-Free-blue)
+
+![VOID//OS Preview](preview.png)
 
 ## Features
 
