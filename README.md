@@ -10,7 +10,7 @@ Developed by **Game Hive Studios**.
 ![Price](https://img.shields.io/badge/Price-Free-blue)
 [![Support us on Ko-fi](https://img.shields.io/badge/Support%20us-Ko--fi-FFD600?logo=ko-fi&logoColor=black)](https://ko-fi.com/gamehivestudios)
 
-![VOID//OS Preview](preview.webp)
+![VOID//OS Preview](preview.png)
 
 ## About
 
