@@ -104,7 +104,7 @@ If you lose the copied key or need to configure the wallpaper again, open a term
 ### Linux — Wayland
 
 ```bash
-wl-copy < control.key
+tr -d '\r\n' < control.key | wl-copy
 ```
 
 ### Linux — X11
