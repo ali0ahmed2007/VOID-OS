@@ -1,5 +1,7 @@
 # VOID//OS — Dark Fantasy HUD
 
+![VOID//OS Preview](preview.png)
+
 A customizable dark fantasy wallpaper with immersive visual effects and real-time system monitoring.
 
 **Developed by Game Hive Studios**
