@@ -8,6 +8,7 @@ Developed by **Game Hive Studios**.
 ![Linux](https://img.shields.io/badge/Linux-Tested-green)
 ![Windows](https://img.shields.io/badge/Windows-Experimental-orange)
 ![Price](https://img.shields.io/badge/Price-Free-blue)
+[![Support us on Ko-fi](https://img.shields.io/badge/Support%20us-Ko--fi-FFD600?logo=ko-fi&logoColor=black)](https://ko-fi.com/gamehivestudios)
 
 ![VOID//OS Preview](preview.png)
 
