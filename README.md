@@ -2,7 +2,7 @@
 
 A customizable dark fantasy system-monitoring wallpaper.
 
-Developed by Game Hive Studios.
+Developed by **Game Hive Studios**.
 
 ![Version](https://img.shields.io/badge/Version-2.3.1_Beta-red)
 ![Linux](https://img.shields.io/badge/Linux-Tested-green)
@@ -11,93 +11,207 @@ Developed by Game Hive Studios.
 
 ![VOID//OS Preview](preview.png)
 
-> V2.3.1 Beta is currently being prepared for public release.
+## About
+
+VOID//OS transforms your desktop into a customizable dark fantasy interface with immersive visual effects and optional real-time system monitoring.
 
 ## Features
 
-- Customizable clock and date
-- Rain, particles and eye glow effects
-- Custom colors and backgrounds
-- CPU, GPU, RAM and storage monitoring
-- Network speed, latency and battery information
-- Music information and playback controls
+### Visuals and Customization
+
+- Customizable clock and date.
+- Animated rain and particles.
+- Glowing red eyes.
+- Custom colors and backgrounds.
+- Adjustable interface size and position.
+- Adjustable transparency and visual effects.
+
+### System Monitoring
+
+- CPU and GPU usage.
+- RAM and storage usage.
+- Hardware temperatures.
+- Download and upload speeds.
+- Network latency.
+- Battery information.
+- System uptime.
+
+### Music Integration
+
+- Current track and artist.
+- Album artwork.
+- Playback progress.
+- Play, pause, previous and next controls.
+- Playback position control.
+
+## Download
+
+- [Steam Workshop — VOID//OS](https://steamcommunity.com/sharedfiles/filedetails/?id=3865048489)
+- [GitHub Releases — VOID//OS Companion](https://github.com/ali0ahmed2007/VOID-OS/releases)
+
+The Companion package is approximately **13.5 KB**, excluding dependencies downloaded during installation.
 
 ## Standalone Mode
 
-The wallpaper works without additional software.
-Live system monitoring and music require VOID//OS Companion.
+VOID//OS works without additional software.
 
-## Installation
+The Companion is optional and is only required for live system monitoring and music integration.
 
-1. Subscribe to VOID//OS on Steam Workshop:
-   https://steamcommunity.com/sharedfiles/filedetails/?id=3865048489
+## Companion Installation
 
-2. Download VOID-OS-Companion.zip from GitHub Releases:
-   https://github.com/ali0ahmed2007/VOID-OS/releases
-
+1. Subscribe to VOID//OS on Steam Workshop when available.
+2. Download `VOID-OS-Companion.zip` from GitHub Releases.
 3. Extract the Companion into a permanent folder.
 
 ### Linux
 
-Open a terminal inside the extracted Companion folder:
+Open a terminal inside the extracted Companion folder and run:
 
-    bash installers/install-linux.sh
+```bash
+bash installers/install-linux.sh
+```
+
+The installer configures the required dependencies, generates a security key and enables automatic startup.
 
 ### Windows (Experimental)
 
 Install Python 3 and Wallpaper Engine first.
 
-Open PowerShell inside the extracted Companion folder:
+Open PowerShell inside the extracted Companion folder and run:
 
-    powershell -ExecutionPolicy Bypass -File installers/install-windows.ps1
+```powershell
+powershell -ExecutionPolicy Bypass -File installers/install-windows.ps1
+```
 
-### Connect the wallpaper
+Windows compatibility has not yet been tested.
+
+## Connect the Wallpaper
 
 1. Select VOID//OS in Wallpaper Engine.
 2. Open the wallpaper settings.
-3. Find Companion Security Key.
-4. Paste the key copied by the installer.
+3. Find **Companion Security Key**.
+4. Paste the security key copied by the installer, if clipboard copying succeeded.
 5. Apply the settings.
 
-If clipboard copying fails, find the key in control.key
-inside the Companion folder.
+When the connection is successful, the wallpaper displays **LIVE SYSTEM DATA**.
 
-Keep the Companion folder in its original location.
-Automatic startup is configured by the installer.
+Keep the Companion folder in its original location to avoid breaking automatic startup.
+
+## Retrieve Your Security Key
+
+If you lose the copied key or need to configure the wallpaper again, open a terminal inside the Companion folder.
+
+### Linux — Wayland
+
+```bash
+wl-copy < control.key
+```
+
+### Linux — X11
+
+```bash
+xclip -selection clipboard < control.key
+```
+
+### Windows — PowerShell
+
+```powershell
+Set-Clipboard -Value ((Get-Content .\control.key -Raw).Trim())
+```
+
+If clipboard tools are unavailable, open the `control.key` file manually and copy its contents.
+
+Paste the key into **Companion Security Key** in the wallpaper settings.
+
+You do not need to reinstall the Companion to retrieve your key.
 
 ## Compatibility
 
-- Fedora KDE: Tested
-- Other Linux distributions: Not fully tested
-- Windows: Experimental and untested
-- macOS: Unsupported
+| Platform | Status |
+|---|---|
+| Fedora KDE | Tested |
+| Other Linux distributions | Not fully tested |
+| Windows 10/11 | Experimental and untested |
+| macOS | Unsupported |
 
-Some metrics and desktop interactions depend on platform support.
+Some hardware metrics and desktop interactions depend on platform support.
+
+## Performance
+
+VOID//OS is designed to minimize resource usage through:
+
+- Adjustable visual effects.
+- Configurable refresh intervals.
+- Optimized system monitoring.
+- Music artwork caching.
+- Reduced background activity when the wallpaper is hidden.
+
+Actual resource usage depends on your hardware, settings and wallpaper renderer.
 
 ## Security and Privacy
 
-The Companion service listens on localhost only.
-A unique security key is generated during installation.
-System information is not uploaded by the Companion.
-Network latency is measured using 1.1.1.1.
+- The Companion communicates through localhost only.
+- A unique security key is generated during installation.
+- Existing security keys are preserved during reinstallation.
+- System information is not uploaded by the Companion.
+- Network latency is measured using `1.1.1.1`.
+- No account registration is required.
 
-Never share your security key or export it in wallpaper presets.
-Clear the key from your clipboard history after configuration.
+**Never share your security key or export it in wallpaper presets. Clear your clipboard history after configuration.**
 
 ## Uninstallation
 
-Linux:
+Open a terminal inside the Companion folder.
 
-    bash installers/uninstall-linux.sh
+### Linux
 
-Windows:
+```bash
+bash installers/uninstall-linux.sh
+```
 
-    powershell -ExecutionPolicy Bypass -File installers/uninstall-windows.ps1
+### Windows
 
-Uninstallation removes automatic startup without deleting
-your wallpaper, security key or Companion folder.
+```powershell
+powershell -ExecutionPolicy Bypass -File installers/uninstall-windows.ps1
+```
+
+Uninstallation stops the Companion and removes automatic startup without deleting your wallpaper, security key or Companion folder.
+
+## Known Limitations
+
+- Windows support is experimental and untested.
+- Some hardware sensors may not be available.
+- Music playback controls depend on desktop mouse interaction support.
+- Security key persistence after reboot requires further testing.
+- Steam Workshop availability depends on moderation and visibility settings.
+
+## Roadmap
+
+- [x] Customizable wallpaper interface.
+- [x] Real-time system monitoring.
+- [x] Music integration.
+- [x] Visual effects.
+- [x] Companion security system.
+- [x] Automatic startup.
+- [x] Lightweight Companion package.
+- [x] Direct Steam Workshop integration tested on Fedora KDE.
+- [ ] Full Windows compatibility testing.
+- [ ] Improved desktop mouse interaction.
+- [ ] Additional customization options.
+- [ ] Further performance improvements.
+
+## Support
+
+If you enjoy VOID//OS, consider giving this repository a star.
+
+Report bugs, request features or share suggestions through [GitHub Issues](https://github.com/ali0ahmed2007/VOID-OS/issues).
 
 ## Credits
 
-Game Hive Studios
+Developed by **Game Hive Studios**.
 
+---
+
+**VOID//OS — V2.3.1 Beta**
+
+Free to download and use.
