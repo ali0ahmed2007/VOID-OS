@@ -119,7 +119,7 @@ xclip -selection clipboard < control.key
 ### Windows — PowerShell
 
 ```powershell
-Set-Clipboard -Value ((Get-Content .\control.key -Raw).Trim())
+Get-Content control.key | Set-Clipboard
 ```
 
 If clipboard tools are unavailable, open the `control.key` file manually and copy its contents.
