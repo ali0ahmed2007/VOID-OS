@@ -4,9 +4,9 @@ A customizable dark fantasy system-monitoring wallpaper.
 
 Developed by **Game Hive Studios**.
 
-![Version](https://img.shields.io/badge/Version-2.3.1_Beta-red)
-![Linux](https://img.shields.io/badge/Linux-Tested-green)
-![Windows](https://img.shields.io/badge/Windows-Experimental-orange)
+![Version](https://img.shields.io/badge/Version-2.3.1_Stable-green)
+![Linux](https://img.shields.io/badge/Linux-Supported-green)
+![Windows](https://img.shields.io/badge/Windows-Supported-green)
 ![Price](https://img.shields.io/badge/Price-Free-blue)
 [![Support us on Ko-fi](https://img.shields.io/badge/Support%20us-Ko--fi-FFD600?logo=ko-fi&logoColor=black)](https://ko-fi.com/gamehivestudios)
 
@@ -15,6 +15,8 @@ Developed by **Game Hive Studios**.
 ## About
 
 VOID//OS transforms your desktop into a customizable dark fantasy interface with immersive visual effects and optional real-time system monitoring.
+
+Officially available on Steam Workshop for Windows and compatible Linux systems.
 
 ## Features
 
@@ -54,13 +56,13 @@ The Companion package is approximately **13.5 KB**, excluding dependencies downl
 
 ## Standalone Mode
 
-VOID//OS works without additional software.
+VOID//OS works without additional software beyond a compatible wallpaper renderer.
 
 The Companion is optional and is only required for live system monitoring and music integration.
 
 ## Companion Installation
 
-1. Subscribe to VOID//OS on Steam Workshop when available.
+1. Subscribe to VOID//OS on Steam Workshop.
 2. Download `VOID-OS-Companion.zip` from GitHub Releases.
 3. Extract the Companion into a permanent folder.
 
@@ -74,7 +76,7 @@ bash installers/install-linux.sh
 
 The installer configures the required dependencies, generates a security key and enables automatic startup.
 
-### Windows (Experimental)
+### Windows
 
 Install Python 3 and Wallpaper Engine first.
 
@@ -84,7 +86,7 @@ Open PowerShell inside the extracted Companion folder and run:
 powershell -ExecutionPolicy Bypass -File installers/install-windows.ps1
 ```
 
-Windows compatibility has not yet been tested.
+Windows support has been tested and is no longer considered experimental.
 
 ## Connect the Wallpaper
 
@@ -130,10 +132,12 @@ You do not need to reinstall the Companion to retrieve your key.
 
 | Platform | Status |
 |---|---|
-| Fedora KDE | Tested |
+| Fedora KDE | Tested and supported |
 | Other Linux distributions | Not fully tested |
-| Windows 10/11 | Experimental and untested |
+| Windows 10/11 | Supported |
 | macOS | Unsupported |
+
+Linux requires a compatible wallpaper renderer, such as the Wallpaper Engine KDE plugin.
 
 Some hardware metrics and desktop interactions depend on platform support.
 
@@ -180,11 +184,10 @@ Uninstallation stops the Companion and removes automatic startup without deletin
 
 ## Known Limitations
 
-- Windows support is experimental and untested.
 - Some hardware sensors may not be available.
 - Music playback controls depend on desktop mouse interaction support.
 - Security key persistence after reboot requires further testing.
-- Steam Workshop availability depends on moderation and visibility settings.
+- Compatibility with additional Linux distributions may vary.
 
 ## Roadmap
 
@@ -195,15 +198,20 @@ Uninstallation stops the Companion and removes automatic startup without deletin
 - [x] Companion security system.
 - [x] Automatic startup.
 - [x] Lightweight Companion package.
-- [x] Direct Steam Workshop integration tested on Fedora KDE.
-- [ ] Full Windows compatibility testing.
+- [x] Steam Workshop integration.
+- [x] Windows compatibility testing.
+- [x] Fedora KDE compatibility testing.
+- [x] Official stable release.
 - [ ] Improved desktop mouse interaction.
 - [ ] Additional customization options.
+- [ ] Broader Linux compatibility.
 - [ ] Further performance improvements.
 
 ## Support
 
 If you enjoy VOID//OS, consider giving this repository a star.
+
+[Support Game Hive Studios on Ko-fi](https://ko-fi.com/gamehivestudios)
 
 Report bugs, request features or share suggestions through [GitHub Issues](https://github.com/ali0ahmed2007/VOID-OS/issues).
 
@@ -213,6 +221,6 @@ Developed by **Game Hive Studios**.
 
 ---
 
-**VOID//OS — V2.3.1 Beta**
+**VOID//OS — V2.3.1 Stable**
 
 Free to download and use.
