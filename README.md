@@ -2,13 +2,13 @@
 
 A customizable dark fantasy system-monitoring wallpaper.
 
-Developed by **Game Hive Studios**.
+Developed by **RiftHatch Studios**.
 
 ![Version](https://img.shields.io/badge/Version-2.3.1_Stable-green)
 ![Linux](https://img.shields.io/badge/Linux-Supported-green)
 ![Windows](https://img.shields.io/badge/Windows-Supported-green)
 ![Price](https://img.shields.io/badge/Price-Free-blue)
-[![Support us on Ko-fi](https://img.shields.io/badge/Support%20us-Ko--fi-FFD600?logo=ko-fi&logoColor=black)](https://ko-fi.com/gamehivestudios)
+[![Support us on Ko-fi](https://img.shields.io/badge/Support%20us-Ko--fi-31E6C1?logo=ko-fi&logoColor=black)](https://ko-fi.com/rifthatch)
 
 ![VOID//OS Preview](preview.png)
 
@@ -211,13 +211,13 @@ Uninstallation stops the Companion and removes automatic startup without deletin
 
 If you enjoy VOID//OS, consider giving this repository a star.
 
-[Support Game Hive Studios on Ko-fi](https://ko-fi.com/gamehivestudios)
+[Support RiftHatch Studios on Ko-fi](https://ko-fi.com/rifthatch)
 
 Report bugs, request features or share suggestions through [GitHub Issues](https://github.com/ali0ahmed2007/VOID-OS/issues).
 
 ## Credits
 
-Developed by **Game Hive Studios**.
+Developed by **RiftHatch Studios**.
 
 ---
 
